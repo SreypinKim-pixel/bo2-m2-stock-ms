@@ -1,6 +1,7 @@
 package kh.edu.istad.restapi.repository;
 
-import kh.edu.istad.restapi.model.Category;
+import kh.edu.istad.stockms.model.Category;
+import kh.edu.istad.stockms.repository.CategoryRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -13,6 +14,13 @@ public class CategoryRepositoryTest {
 
     @Autowired
     private CategoryRepository categoryRepository;
+
+    @Test
+    void testUpdateCategoryIcon() {
+        Integer id = 1;
+        String icon = "electronics.png";
+        categoryRepository.updateCategoryIcon(id, icon);
+    }
 
     @Test
     void testFilterCategories() {
