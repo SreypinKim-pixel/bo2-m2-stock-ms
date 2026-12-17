@@ -1,4 +1,4 @@
-package kh.edu.istad.restapi.repository;
+package kh.edu.istad.stock.ms.repository;
 
 import kh.edu.istad.stockms.model.Category;
 import kh.edu.istad.stockms.repository.CategoryRepository;

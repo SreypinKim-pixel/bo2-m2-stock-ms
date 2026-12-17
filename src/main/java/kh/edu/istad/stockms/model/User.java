@@ -10,7 +10,7 @@ import java.util.UUID;
 @Setter
 @NoArgsConstructor
 @Entity
-@Table(name="m2_users")
+@Table(name="users")
 public class User {
     @Id
     @GeneratedValue(strategy= GenerationType.UUID)

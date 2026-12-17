@@ -1,10 +1,10 @@
-package kh.edu.istad.restapi;
+package kh.edu.istad.stock.ms;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class B02M2RestapiApplicationTests {
+class B02M2StockMsApplicationTests {
 
     @Test
     void contextLoads() {

@@ -11,17 +11,21 @@ import java.util.UUID;
 @Setter
 @NoArgsConstructor
 @Entity
-@Table(name="m2_customers")
+@Table(name="customers")
 public class Customer {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
+
     @Column(nullable = false, unique = true, length = 12)
     private String phoneNumber;
+
     @Column(nullable = false, unique = true)
     private String email;
+
     @Column(nullable = false, unique = true)
     private String address;
+
     @Column(nullable = false)
     private Boolean isDeleted;
 
